@@ -26,6 +26,7 @@ This project uses GitHub Flow: `master` is always deployable, feature branches m
 
 Branch names follow the format `<type>/<issue-number>-<short-description>`, where type matches the conventional commit types. Example: `feat/12-recurring-event-checklist`. The bootstrap branch `chore/0-project-repo-setup` is an exception (no issue number).
 
+
 ## Issues
 
 Anyone can open an issue. Use `.github/ISSUE_TEMPLATE/general.md`. Blank issues are disabled. Labels (`bug`, `enhancement`, `chore`, `refactor`, `test`, `documentation`) are applied manually. Labels are defined in `.github/labels.yml` and synced to GitHub via the `sync-labels` workflow on push to `master`.
@@ -35,6 +36,16 @@ For security vulnerabilities, do not open a public issue — use the private adv
 ## Pull requests
 
 Restricted to collaborators. Use `.github/PULL_REQUEST_TEMPLATE.md`. Sections: summary, related issue (`Closes #`), testing checklist, additional notes, references.
+
+## Branch rulesets
+
+### `master`
+
+- Pull request required before merging (0 approvals required; stale reviews dismissed on new push; all review threads must be resolved)
+- Force pushes blocked
+- Branch deletion blocked
+- Only squash merge is allowed; merge commits and rebase merge are disabled
+- Status checks will be added once CI is set up
 
 ## Commits and AI attribution
 
