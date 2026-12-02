@@ -12,6 +12,16 @@ The project is in its initial setup phase — no application code exists yet. Up
 
 This project uses GitHub Flow: `master` is always deployable, feature branches merge into it via pull requests, and releases are tags on `master`. There are no long-lived release branches.
 
+## Issues
+
+Anyone can open an issue. Use `.github/ISSUE_TEMPLATE/general.md`. Blank issues are disabled. Labels (`bug`, `enhancement`, `chore`, `refactor`, `test`, `documentation`) are applied manually. Labels are defined in `.github/labels.yml` and synced to GitHub via the `sync-labels` workflow on push to `master`.
+
+For security vulnerabilities, do not open a public issue — use the private advisory form linked in the issue template chooser (GitHub Security tab).
+
+## Pull requests
+
+Restricted to collaborators. Use `.github/PULL_REQUEST_TEMPLATE.md`. Sections: summary, related issue (`Closes #`), testing checklist, additional notes, references.
+
 ## Commits and AI attribution
 
 Knot Calendar follows the `Assisted-by` convention from Fedora's [AI-Assisted Contributions Policy](https://docs.fedoraproject.org/en-US/council/policy/ai-contribution-policy/).
