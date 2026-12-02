@@ -8,6 +8,18 @@ Knot Calendar is a self-hosted calendar where every occurrence of a recurring ev
 
 The project is in its initial setup phase — no application code exists yet. Update this file as the stack and architecture are established.
 
+## Conventional commits
+
+Commit messages follow the [Conventional Commits](https://www.conventionalcommits.org/) specification:
+
+    <type>(<scope>): <description>
+
+Types: `feat`, `fix`, `docs`, `chore`, `refactor`, `test`, `ci`.
+
+- Keep the description short and in the imperative mood ("add", not "added").
+- Scope is optional; use it when the change is clearly scoped to one area (e.g. `feat(calendar): add recurring event support`).
+- Breaking changes get a `!` after the type (`feat!:`) and a `BREAKING CHANGE:` footer.
+
 ## Branching strategy
 
 This project uses GitHub Flow: `master` is always deployable, feature branches merge into it via pull requests, and releases are tags on `master`. There are no long-lived release branches.
