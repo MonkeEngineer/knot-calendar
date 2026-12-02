@@ -8,6 +8,10 @@ Knot Calendar is a self-hosted calendar where every occurrence of a recurring ev
 
 The project is in its initial setup phase — no application code exists yet. Update this file as the stack and architecture are established.
 
+## Branching strategy
+
+This project uses GitHub Flow: `master` is always deployable, feature branches merge into it via pull requests, and releases are tags on `master`. There are no long-lived release branches.
+
 ## Commits and AI attribution
 
 Knot Calendar follows the `Assisted-by` convention from Fedora's [AI-Assisted Contributions Policy](https://docs.fedoraproject.org/en-US/council/policy/ai-contribution-policy/).
