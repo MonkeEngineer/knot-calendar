@@ -45,6 +45,7 @@ Restricted to collaborators. Use `.github/PULL_REQUEST_TEMPLATE.md`. Sections: s
 - Force pushes blocked
 - Branch deletion blocked
 - Only squash merge is allowed; merge commits and rebase merge are disabled
+- Squash commit title uses the PR title; squash commit body uses the PR body — write PR titles as conventional commits
 - Status checks will be added once CI is set up
 - Branch is automatically deleted on GitHub after the PR is merged; delete the local branch too after merging (`git branch -d <branch>`)
 
