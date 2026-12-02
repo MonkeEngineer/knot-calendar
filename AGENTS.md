@@ -53,7 +53,7 @@ Restricted to collaborators. Use `.github/PULL_REQUEST_TEMPLATE.md`. Sections: s
 
 Knot Calendar follows the `Assisted-by` convention from Fedora's [AI-Assisted Contributions Policy](https://docs.fedoraproject.org/en-US/council/policy/ai-contribution-policy/).
 
-- When an AI tool meaningfully contributed to a commit (code, tests, docs, design), add a trailer at the end of the commit message:
+- When an AI tool meaningfully contributed to a commit or pull request (code, tests, docs, design), add a trailer at the end of the commit message or PR description:
 
       Assisted-by: AGENT_NAME:MODEL_VERSION
 
