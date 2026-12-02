@@ -8,6 +8,4 @@ To report a vulnerability, please use GitHub's private vulnerability reporting v
 
 ## License
 
-This project is licensed under the [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0).
-
-AGPL-3.0 is a copyleft license. If you run a modified version of Knot Calendar as a network service, you must make the source code of your modifications available to users of that service under the same license.
+This project is licensed under the [GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0): you can use, modify, and distribute it freely, but if you run a modified version as a network service, you must make the source of your modifications available under the same license.
