@@ -24,6 +24,8 @@ Types: `feat`, `fix`, `docs`, `chore`, `refactor`, `test`, `ci`.
 
 This project uses GitHub Flow: `master` is always deployable, feature branches merge into it via pull requests, and releases are tags on `master`. There are no long-lived release branches.
 
+Branch names follow the format `<type>/<issue-number>-<short-description>`, where type matches the conventional commit types. Example: `feat/12-recurring-event-checklist`. The bootstrap branch `chore/0-project-repo-setup` is an exception (no issue number).
+
 ## Issues
 
 Anyone can open an issue. Use `.github/ISSUE_TEMPLATE/general.md`. Blank issues are disabled. Labels (`bug`, `enhancement`, `chore`, `refactor`, `test`, `documentation`) are applied manually. Labels are defined in `.github/labels.yml` and synced to GitHub via the `sync-labels` workflow on push to `master`.
