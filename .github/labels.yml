@@ -17,11 +17,11 @@ labels:
     description: Code restructuring without behavior change
 
   - name: test
-    color: 0e8a16
+    color: "0e8a16"
     description: Adding or fixing tests
 
   - name: documentation
-    color: 0075ca
+    color: "0075ca"
     description: Improvements or additions to documentation
 
   # Triage
@@ -34,7 +34,7 @@ labels:
     description: Good for newcomers
 
   - name: help wanted
-    color: 008672
+    color: "008672"
     description: Extra attention is needed
 
   - name: question
